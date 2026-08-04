@@ -1,0 +1,22 @@
+# Unreal Engine - carpetas generadas
+**/Binaries/
+**/DerivedDataCache/
+**/Intermediate/
+**/Saved/
+
+# Visual Studio
+.vs/
+*.sln
+*.suo
+*.VC.db
+*.VC.opendb
+
+# Archivos temporales
+*.tmp
+*.log
+
+# Compilación
+Debug/
+DebugGame/
+Development/
+Shipping/
